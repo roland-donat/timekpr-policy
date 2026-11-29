@@ -108,6 +108,7 @@ noe:
     # [début, fin] inclusive. Utile pour un voyage, un pont, etc.
     extra_dates:
       - ["2026-06-23", "2026-07-04"]   # plage inclusive
+      - ["2026-11-30", "2026-12-04"]   # stage de 3e
     #   - "2026-11-02"                   # jour unique (pont)
     timelimits: [150, 150, 150, 150, 150, 150, 150]
     # 10-19 : heures 10 à 19 incluses, coupure à 20h pile pendant les vacances.
