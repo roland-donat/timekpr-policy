@@ -108,7 +108,6 @@ noe:
     # [début, fin] inclusive. Utile pour un voyage, un pont, etc.
     extra_dates:
       - ["2026-06-23", "2026-07-04"]   # plage inclusive
-      - ["2026-11-30", "2026-12-04"]   # stage de 3e
     #   - "2026-11-02"                   # jour unique (pont)
     timelimits: [150, 150, 150, 150, 150, 150, 150]
     # 10-19 : heures 10 à 19 incluses, coupure à 20h pile pendant les vacances.
@@ -116,6 +115,22 @@ noe:
 
   #   timelimits_notes:  
   #     max_daily_minutes: [240, 240, 240, 240, 240, 240, 240]
+
+  # --- Périodes datées (optionnel) ---
+  # Réglages ponctuels qui expirent seuls : rien à annuler après la dernière date.
+  # Priorité : période > vacances > jours fériés. 'overrides' est fusionné sur la
+  # configuration normale (pas sur le profil vacances). 'dates' accepte un jour
+  # "AAAA-MM-JJ" ou une plage [début, fin] inclusive ; une date illisible fait
+  # rejeter toute la politique.
+  periodes:
+    - label: "Stage de 3e"
+      dates:
+        - ["2026-11-30", "2026-12-04"]
+      overrides:
+        # Calcul sur les notes comme d'habitude, coupure à 19h comme d'habitude,
+        # mais le plafond de chaque jour est le plus haut de la semaine (240).
+        timelimits_notes:
+          max_daily_minutes: [240, 240, 240, 240, 240, 240, 240]
 
   # # --- Override jours fériés (optionnel) ---
   # # Profil appliqué les jours fériés français TOMBANT EN PÉRIODE SCOLAIRE
