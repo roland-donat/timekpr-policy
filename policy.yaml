@@ -123,12 +123,12 @@ noe:
   # "AAAA-MM-JJ" ou une plage [début, fin] inclusive ; une date illisible fait
   # rejeter toute la politique.
   periodes:
-    - label: "Bonus de 30 min"
-      dates: ["2026-12-20"]
+    - label: "Bonus de 20 min"
+      dates: ["2026-12-24"]
       overrides:
-        # Vacances de Noël + 30 min : la période se fusionne sur la config
+        # Vacances de Noël + 20 min : la période se fusionne sur la config
         # normale, donc les réglages vacances sont repris en entier.
-        timelimits: [180, 180, 180, 180, 180, 180, 180]
+        timelimits: [170, 170, 170, 170, 170, 170, 170]
         allowed_hours: ["10-19"]
 
   # # --- Override jours fériés (optionnel) ---
